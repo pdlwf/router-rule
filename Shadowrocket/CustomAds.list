@@ -10,3 +10,12 @@ DOMAIN,cdn.adbert.com.tw
 # Advertising Tracking
 DOMAIN-SUFFIX,eyeota.net
 DOMAIN-SUFFIX,scorecardresearch.com
+
+# LOGLY Advertising Network
+DOMAIN-SUFFIX,logly.co.jp
+
+# The Trade Desk Advertising
+DOMAIN-SUFFIX,adsrvr.org
+
+# Additional Ad Script Candidate
+DOMAIN,ad-specs.guoshipartners.com
