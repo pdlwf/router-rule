@@ -1,1 +1,12 @@
 # Personal ad domains. Add verified advertising hosts with DOMAIN or DOMAIN-SUFFIX.
+
+# Biquge Advertising Networks
+DOMAIN-SUFFIX,holmesmind.com
+DOMAIN-SUFFIX,scupio.com
+DOMAIN-SUFFIX,criteo.com
+DOMAIN-SUFFIX,rubiconproject.com
+DOMAIN,cdn.adbert.com.tw
+
+# Advertising Tracking
+DOMAIN-SUFFIX,eyeota.net
+DOMAIN-SUFFIX,scorecardresearch.com
